@@ -23,7 +23,8 @@ Form1.addEventListener("submit",  ()=> {
 
 //  console.log(isvalid ? "valid" :"Invalid");
 
-console.log(/)
+console.log(/^[A-Za-z ]+$/.test(nm) ? "Valid" : "Invalid")
 
+  //   console.log(isValid ? "Valid" : "Invalid");
   });
     

@@ -1,0 +1,30 @@
+const Register =()=>{
+    function takeinput(e){
+
+           console.log(e.target.value);
+           console.log(e.type);
+           console.log(e.target);
+           console.log(e.);
+           console.log(e.target.value);
+           
+
+
+
+    }
+    let a=10;
+    return( 
+        <>
+             <div>Register</div>
+             <input type ="text " name="sometext " onchange={takeinput}/>
+
+             {a==10 && b==20? <p>Value of a is {a}</p>}
+
+        </>
+
+    );
+
+
+
+
+
+};
