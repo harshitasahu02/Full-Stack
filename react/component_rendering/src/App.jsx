@@ -1,5 +1,4 @@
-import Register from "./components/Register";
-import Home from "./pages/Home";
+import Home from
 const App= ()=>{
     return(
         <>
@@ -8,6 +7,7 @@ const App= ()=>{
         </div>
         <>Home</>
         <>Register</>
+        <>Student</>
         </>
     );
 

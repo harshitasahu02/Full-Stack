@@ -7,8 +7,10 @@ const Home=()=>{
     return (
         <>
            <div>Home</div>
-           <Product selectProduct ={selectProduct} pdName="Laptop"/>
-           <Product selectProduct ={selectProduct} pdName="Mobile"/>
+           <div className="flex justify-between">
+            <Product selectProduct ={selectedProduct} pdName="Laptop"/>
+           <Product selectProduct ={selectedProduct} pdName="Mobile"/>
+           </div>
         </>
     );
 };

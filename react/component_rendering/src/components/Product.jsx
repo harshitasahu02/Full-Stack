@@ -1,4 +1,4 @@
- import Home from "../pages/Home";
+ 
 const Product =(props)=>{
     function AddtoCart(){
         props.selectProduct(props.pdtName);
